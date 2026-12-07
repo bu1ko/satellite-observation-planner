@@ -1,0 +1,7 @@
+{
+  "source_url": "https://raw.githubusercontent.com/skyfielders/python-skyfield/master/ci/de421.bsp",
+  "original_source_url": "https://ssd.jpl.nasa.gov/ftp/eph/planets/bsp/de421.bsp",
+  "fetched_at": "2026-12-07T00:04:16.225926+00:00",
+  "sha256": "a20a7139da04cbc462454634918e9a9ca69127044e2cc9d4f9c16e238d2deedc",
+  "size_bytes": 16788480
+}

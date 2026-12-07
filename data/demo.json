@@ -1,0 +1,12 @@
+{
+  "snapshot": "data/stations_20261207T000359333761Z.json",
+  "start_utc": "2026-12-06T00:00:00+00:00",
+  "end_utc": "2026-12-08T00:00:00+00:00",
+  "latitude": 42.2808,
+  "longitude": -83.743,
+  "elevation_m": 0.0,
+  "timezone": "America/Detroit",
+  "minimum_elevation": 20,
+  "default_priority": 5,
+  "notes": "Fixed real STATIONS response, all records selected. Replay dates are intentional and never silently shifted to today."
+}
