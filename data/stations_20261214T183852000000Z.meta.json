@@ -1,0 +1,12 @@
+{
+  "source_url": "https://celestrak.org/NORAD/elements/gp.php?GROUP=stations&FORMAT=csv",
+  "fetched_at": "2026-12-14T18:38:52+00:00",
+  "sha256": "10c38904958b816ecdc8e25c83d24c31acc33b3523438a92e1f6ffbcb2315c45",
+  "record_count": 17,
+  "group": "stations",
+  "format": "csv",
+  "raw_record_count": 17,
+  "cleaning": "strict validation; latest epoch per NORAD ID; no skipped rows",
+  "epoch_min": "2026-12-14T01:41:17.829600+00:00",
+  "epoch_max": "2026-12-14T08:07:52.808160+00:00"
+}

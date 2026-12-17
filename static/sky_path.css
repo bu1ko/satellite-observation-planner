@@ -1,0 +1,55 @@
+.sky-widget {
+    margin:.9rem 0; border:1px solid #84b9ed33; border-radius:13px;
+    background:radial-gradient(ellipse at 36% 44%, #11304a 0, #071b2e 48%, #061425 90%);
+    color:#e7f2ff; font:14px/1.4 system-ui,sans-serif;
+    font-variant-numeric:tabular-nums; container-type:inline-size;
+}
+.sky-widget button {
+    border:1px solid transparent; background:transparent; color:#bed3ea;
+    font:inherit; font-size:13px; cursor:pointer; border-radius:7px; padding:.3rem .6rem;
+}
+.sky-widget button:hover {background:#97c6f01c; color:white}
+.sky-widget button[aria-pressed="true"] {
+    color:var(--signal); background:color-mix(in srgb,var(--signal) 11%,transparent);
+    border-color:color-mix(in srgb,var(--signal) 38%,transparent)
+}
+.sky-widget :focus-visible {outline:2px solid var(--signal); outline-offset:1px}
+.sky-toolbar, .sky-player {display:flex; align-items:center; gap:.45rem; padding:.65rem 1rem}
+.sky-toolbar strong {margin-right:auto; font-size:.96rem}
+.sky-toolbar .sky-top, .sky-toolbar .sky-reset, .sky-player .sky-play {border-color:#8dbde53b}
+.sky-scene {display:grid; grid-template-columns:minmax(0,1fr) 13rem; align-items:center}
+.sky-view {position:relative; min-width:0}
+.sky-view canvas {display:block; width:100%; height:clamp(300px,38cqw,375px);
+    touch-action:none; cursor:grab; user-select:none}
+.sky-view canvas:active {cursor:grabbing}
+.sky-hint {position:absolute; bottom:.4rem; width:100%; pointer-events:none;
+    text-align:center; font-size:12px; color:#9ab6d1}
+.sky-stops {display:grid; gap:.5rem; padding:.7rem 1rem .7rem 0}
+.sky-stops button {display:flex; flex-wrap:wrap; align-items:baseline;
+    justify-content:space-between; gap:.25rem .5rem; padding:.8rem;
+    text-align:left; color:#e1edfc; background:#92b6e00c; border-color:#92b6e02b}
+.sky-stops small {font-size:.8rem; opacity:1}
+.sky-stops strong {font-size:1rem}
+.sky-stops span {width:100%; font-size:.8rem; color:#b8cde4}
+.sky-player {border-top:1px solid #80adcf2b; gap:.85rem}
+.sky-player .sky-play {color:var(--signal); min-width:3.9rem}
+.sky-player input {flex:1; min-width:4rem; height:1.1rem; accent-color:var(--signal); cursor:pointer}
+.sky-player output {color:#e1ebf9; font-size:.84rem; overflow-wrap:anywhere}
+@container (max-width:680px) {
+    .sky-scene {grid-template-columns:minmax(0,1fr)}
+    .sky-stops {grid-template-columns:repeat(3,minmax(0,1fr)); padding:.55rem}
+    .sky-stops button {justify-content:center; align-content:start; text-align:center; padding:.45rem .15rem}
+    .sky-stops small {width:100%}
+    .sky-stops strong {font-size:.86rem}
+    .sky-player {flex-wrap:wrap; gap:.5rem; padding:.6rem}
+    .sky-player output {width:100%; text-align:center}
+    .sky-toolbar {padding:.6rem; flex-wrap:wrap; gap:.3rem}
+    .sky-toolbar button {padding:.3rem .45rem}
+}
+@container (max-width:390px) {
+    .sky-toolbar strong {font-size:.88rem}
+    .sky-stops {gap:.2rem; padding:.3rem}
+    .sky-stops button {overflow-wrap:anywhere}
+    .sky-stops span, .sky-player output {font-size:.73rem}
+    .sky-view canvas {height:260px}
+}
